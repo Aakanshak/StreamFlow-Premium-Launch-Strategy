@@ -1,7 +1,11 @@
 # StreamFlow Premium Launch Strategy
 
 > Portfolio capstone combining business analysis, product analytics, experimentation, and data storytelling to answer: **Should StreamFlow launch a premium tier, and how should it be priced and positioned?**
+> ## Live Application
 
+
+**Streamlit Dashboard:** https://streamflow-premium-launch-strategy.streamlit.app/  
+**GitHub Repository:** https://github.com/Aakanshak/StreamFlow-Premium-Launch-Strategy
 ## Project status
 
 **Phase 1 complete; dashboard preview available:** the reproducible data generator and a deployment-safe Streamlit experiment dashboard are implemented. Full SQL/ETL, experiment notebook, product strategy, and executive memo remain on the roadmap.

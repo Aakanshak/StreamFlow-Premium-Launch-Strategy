@@ -1,0 +1,6 @@
+generated/*.csv
+generated/*.json
+generated-smoke/
+*.db
+*.sqlite
+

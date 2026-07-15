@@ -1,0 +1,24 @@
+{
+  "control": {
+    "users": 12214,
+    "arpu": 8.7787,
+    "activation_rate": 0.9968,
+    "churn_rate": 0.0717,
+    "complaint_rate": 0.0111,
+    "premium_adoption": 0.0
+  },
+  "treatment": {
+    "users": 12214,
+    "arpu": 9.6135,
+    "activation_rate": 0.9958,
+    "churn_rate": 0.0731,
+    "complaint_rate": 0.0157,
+    "premium_adoption": 0.1177
+  },
+  "effects": {
+    "arpu_absolute_lift": 0.8348,
+    "arpu_relative_lift": 0.0951,
+    "churn_delta_pp": 0.14,
+    "complaint_delta_pp": 0.46
+  }
+}

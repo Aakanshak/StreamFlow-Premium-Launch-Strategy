@@ -4,7 +4,7 @@
 
 ## Project status
 
-**Phase 1 — synthetic data foundation:** repository scaffolded; reproducible data generator implemented. Findings will be populated only after the generated data and downstream analyses are validated.
+**Phase 1 complete; dashboard preview available:** the reproducible data generator and a deployment-safe Streamlit experiment dashboard are implemented. Full SQL/ETL, experiment notebook, product strategy, and executive memo remain on the roadmap.
 
 ## Business problem
 
@@ -65,6 +65,25 @@ python 02-data/generate_data.py --users 2000 --seed 42 --output-dir 02-data/gene
 
 Run `python 02-data/generate_data.py --help` for pricing, experiment dates, user count, and seed options.
 
+## Run the dashboard locally
+
+From the repository root:
+
+```bash
+python -m pip install -r 06-dashboard/requirements.txt
+python 06-dashboard/build_app_data.py
+python -m streamlit run 06-dashboard/app.py
+```
+
+Open `http://localhost:8501`. The deployed app uses only compact files under `06-dashboard/app_data/`; it does not require SQLite, PostgreSQL, or the raw event CSV.
+
+## Streamlit Community Cloud coordinates
+
+- Repository: `Aakanshak/StreamFlow-Premium-Launch-Strategy`
+- Branch: `main`
+- Entrypoint: `06-dashboard/app.py`
+- Python: `3.12`
+
 ## Key findings and business impact
 
 This section is deliberately pending analysis. It will be populated from generated, versioned analysis artifacts—not hardcoded claims.
@@ -92,10 +111,10 @@ This section is deliberately pending analysis. It will be populated from generat
 - [ ] Build SQLite schema, loader, SQL, and ETL analyses.
 - [ ] Complete power analysis and A/B test readout.
 - [ ] Build product metrics, RICE prioritization, and retention curves.
-- [ ] Deploy the Streamlit dashboard.
+- [x] Build and locally validate the Streamlit dashboard preview.
+- [ ] Deploy the dashboard to Streamlit Community Cloud.
 - [ ] Finalize the executive memo and recruiter-facing findings.
 
 ## Assumptions and limitations
 
 The data is synthetic and supports demonstration of analytical judgment, not a real investment decision. Core commercial and behavioral assumptions are documented in [`01-business-case/business_case.md`](01-business-case/business_case.md) and will remain visible in the final memo.
-
